@@ -18,7 +18,7 @@ Physicist and CONICET doctoral fellow (FAMAF-UNC) working with X-ray fluorescenc
 |---|--------|-----------|--------|
 | 01 |[Data Analysis and Visualization](diplodatos-2026/01-analisis-visualizacion/) | Descriptive analysis, conditional probability, confidence intervals, Welch t-tests, power analysis, data communication (salary survey) | ✅ Available |
 | 02 | [Exploratory Analysis and Data Curation](02-exploracion-curacion) | KNN imputation, PCA, SQL queries and JOINs, Airbnb data enrichment | ✅ Available |
-| 03 | [Introduction to Machine Learning] (03-intro-aprendizaje-automatico) | Polynomial & Ridge regression, SGD and decision trees, GridSearchCV, ROC/AUC | ✅ Available |
+| 03 | [Introduction to Machine Learning](03-intro-aprendizaje-automatico) | Polynomial & Ridge regression, SGD and decision trees, GridSearchCV, ROC/AUC | ✅ Available |
 | 04 | Supervised Learning | | 🔜  |
 | 05 | Unsupervised Learning | | 🔜  |
 | 06 | Practical Ethics for Data Science | | 🔜 |
